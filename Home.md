@@ -1,0 +1,16 @@
+XEN Orchestra install from source - XENSERVER
+
+###### before running Auto-installer Script:
+
++ XENSERVER: 6.5 > and above would work fine
++ Server pool created over XenCenter Tool
++ Create a VM with XenCenter 
+    + 2GB RAM, 10GB vdisk, 1 vCore CPU
+    + Install Debian jessie 8.11 Core/ Base / minimal installation
+
+
+#### Oneline Auto installer script 
+execute from shell with root:
+```
+wget -O -  https://git.io/fhIr6 | bash
+```
