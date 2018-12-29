@@ -1,4 +1,4 @@
-## XEN Orchestra Community edition install from source - XENSERVER
+## XEN Orchestra Community edition install from source with auto-Installer Script
 
 ##### before running Auto-installer Script:
 
