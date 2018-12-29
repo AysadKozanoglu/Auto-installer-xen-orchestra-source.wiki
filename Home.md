@@ -1,4 +1,4 @@
-XEN Orchestra install from source - XENSERVER
+XEN Orchestra Community edition install from source - XENSERVER
 
 ###### before running Auto-installer Script:
 
@@ -9,7 +9,7 @@ XEN Orchestra install from source - XENSERVER
     + Install Debian jessie 8.11 Core/ Base / minimal installation
 
 
-#### Oneline Auto installer script for XEN Orchestra from source
+#### Oneline Auto installer script for XEN Orchestra Community edition from source
 execute from shell with root:
 ```
 wget -O -  https://git.io/fhIr6 | bash
