@@ -9,7 +9,7 @@ XEN Orchestra install from source - XENSERVER
     + Install Debian jessie 8.11 Core/ Base / minimal installation
 
 
-#### Oneline Auto installer script 
+#### Oneline Auto installer script for XEN Orchestra from source
 execute from shell with root:
 ```
 wget -O -  https://git.io/fhIr6 | bash
