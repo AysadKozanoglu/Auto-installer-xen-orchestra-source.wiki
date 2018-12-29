@@ -1,6 +1,6 @@
 XEN Orchestra Community edition install from source - XENSERVER
 
-###### before running Auto-installer Script:
+##### before running Auto-installer Script:
 
 + XENSERVER: 6.5 > and above would work fine
 + Server pool created over XenCenter Tool
